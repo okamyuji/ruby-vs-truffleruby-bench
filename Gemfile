@@ -22,7 +22,7 @@ gem "sorbet-runtime", "~> 0.6"
 
 # Development tools (skipped on TruffleRuby container via bundle config without 'development')
 group :development do
-  gem "rubocop", "~> 1.92"
+  gem "rubocop", "~> 1.93"
   gem "rubocop-minitest", "~> 0.41"
   gem "rubocop-performance", "~> 1.27"
   gem "sorbet", "~> 0.5"
